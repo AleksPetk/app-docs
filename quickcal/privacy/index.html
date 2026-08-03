@@ -51,11 +51,12 @@
       <section class="content-block">
         <h2>2. Summary</h2>
         <p>
-          QuickCal is designed to keep your food library, calorie logs, profile
-          details, settings, and photos on your device. There is no QuickCal
-          account system and no QuickCal cloud sync for that content. The app
-          does not include analytics SDKs, advertising SDKs, or third-party
-          trackers in its current implementation.
+          QuickCal is designed to keep your food library, calorie logs,
+          settings, theme, tutorial status, trial information, purchase
+          entitlement cache, and optional library photos on your device. There
+          is no QuickCal account system and no QuickCal cloud sync for that
+          content. The app does not include analytics SDKs, advertising SDKs, or
+          third-party trackers in its current implementation.
         </p>
       </section>
 
@@ -71,29 +72,35 @@
           Log or Portion).
         </p>
         <p>
-          <strong>Daily log entries.</strong> Date, time, calories, optional
+          <strong>Daily log history.</strong> Date, time, calories, optional
           macros, a name snapshot at log time, optional portion, and a reference
           to the library source when applicable.
         </p>
         <p>
-          <strong>Profile (optional fields you can enter).</strong> Nickname,
-          height, weight, goal (lose, maintain, or gain weight), and an optional
-          profile photo.
+          <strong>App settings.</strong> Daily calorie goal, day reset time,
+          history retention preference, and a local purchase-status display
+          value.
         </p>
         <p>
-          <strong>Settings.</strong> Daily calorie goal, day reset time, history
-          retention preference, theme selection, whether the tutorial has been
-          seen, and a local purchase-status display value.
+          <strong>Theme.</strong> Your selected visual theme id.
         </p>
         <p>
-          <strong>Entitlement.</strong> App-managed trial start and expiry
-          timestamps, and a local cache of lifetime purchase status from the
-          store (including product id, platform, and related timestamps when a
-          purchase has been recorded).
+          <strong>Tutorial status.</strong> Whether the first-launch tutorial
+          has been seen.
         </p>
         <p>
-          Photos you attach are optimized and saved in the app’s local document
-          storage on the device. They are not uploaded to a QuickCal server.
+          <strong>Trial information.</strong> App-managed trial start and
+          expiry timestamps.
+        </p>
+        <p>
+          <strong>Purchase entitlement cache.</strong> Local cache of lifetime
+          purchase status from the store (including product id, platform, and
+          related timestamps when a purchase has been recorded).
+        </p>
+        <p>
+          Optional food images you attach are optimized and saved in the app’s
+          local document storage on the device. They are not uploaded to a
+          QuickCal server.
         </p>
       </section>
 
@@ -101,19 +108,19 @@
         <h2>4. Permissions</h2>
         <p>
           QuickCal may request access to your photo library so you can attach
-          optional images to library items or your profile. The app does not use
-          the camera for capture in the current implementation. Declining photo
-          access means you cannot add those photos; other features continue to
-          work.
+          optional images to food library items. The app does not use the camera
+          for capture in the current implementation. Declining photo access
+          means you cannot add those photos; other features continue to work.
         </p>
       </section>
 
       <section class="content-block">
         <h2>5. What leaves the device</h2>
         <p>
-          Your food library, calorie logs, profile fields, settings, and photos
-          are not sent to a QuickCal backend. QuickCal does not operate a cloud
-          sync service for that data.
+          Your food library, calorie logs, settings, theme, tutorial status,
+          trial information, purchase entitlement cache, and optional library
+          photos are not sent to a QuickCal backend. QuickCal does not operate a
+          cloud sync service for that data.
         </p>
         <p>
           When you purchase or restore the lifetime unlock, or when the app
@@ -143,11 +150,11 @@
       <section class="content-block">
         <h2>7. Sharing</h2>
         <p>
-          AleksPetk does not sell your QuickCal library, logs, or profile data.
-          Because that content stays on the device, it is not shared with
-          AleksPetk through a QuickCal account or sync service. Platform stores
-          (Apple or Google) process purchase-related information according to
-          their own policies when you buy or restore.
+          AleksPetk does not sell your QuickCal library, logs, settings, or
+          photos. Because that content stays on the device, it is not shared
+          with AleksPetk through a QuickCal account or sync service. Platform
+          stores (Apple or Google) process purchase-related information
+          according to their own policies when you buy or restore.
         </p>
       </section>
 
@@ -157,19 +164,18 @@
           <strong>History retention.</strong> In Settings you can keep log
           history for 1 week, 1 month, 1 year (default), or unlimited. When a
           limited window is active, older log entries are removed automatically.
-          Retention does not delete your library, profile, settings, or photos.
+          Retention does not delete your library, settings, or photos.
         </p>
         <p>
           <strong>Clear History.</strong> Deletes all log entries while keeping
-          your library, profile, settings, theme, tutorial state, and
-          entitlement.
+          your library, settings, theme, tutorial state, and entitlement.
         </p>
         <p>
           <strong>Erase All Data.</strong> Permanently deletes your library
-          (including managed library photos), all history, and profile details,
-          and restores settings defaults (including tutorial state and theme).
-          Trial timestamps and a real store purchase cache are preserved.
-          Simulated development purchase state is cleared.
+          (including managed library photos) and all history, and restores
+          settings defaults (including tutorial state and theme). Trial
+          timestamps and a real store purchase cache are preserved. Simulated
+          development purchase state is cleared.
         </p>
         <p>
           <strong>Uninstall.</strong> Removing the app deletes local QuickCal
