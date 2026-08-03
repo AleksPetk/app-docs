@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Support page placeholder for QuickCal.">
+  <meta name="description" content="Support and help for QuickCal by AleksPetk.">
   <title>Support — QuickCal</title>
   <link rel="stylesheet" href="/styles.css">
 </head>
@@ -16,6 +16,9 @@
       <nav class="nav" aria-label="Primary">
         <a href="/">Apps</a>
         <a href="/quickcal/">QuickCal</a>
+        <a href="/quickcal/privacy/">Privacy</a>
+        <a href="/quickcal/terms/">Terms</a>
+        <a href="/quickcal/support/" aria-current="page">Support</a>
       </nav>
     </div>
   </header>
@@ -31,21 +34,99 @@
       </nav>
 
       <h1>Support</h1>
-      <p class="lede">Get help with QuickCal.</p>
-
-      <div class="placeholder" role="note">
-        <strong>Placeholder:</strong> This is not the final support page.
-        Replace the sections below with official QuickCal contact details and help guidance.
-      </div>
+      <p class="lede">
+        Get help with QuickCal. Contact and answers below reflect the current
+        app implementation.
+      </p>
 
       <section class="content-block">
         <h2>Contact</h2>
-        <p>[Placeholder] Add the preferred support email or contact channel for QuickCal.</p>
+        <p>
+          Email
+          <a href="mailto:support@alekspetk.com">support@alekspetk.com</a>
+          for support and privacy questions. Include your device platform
+          (iOS or Android), app version if known, and a short description of
+          the issue.
+        </p>
       </section>
 
       <section class="content-block">
-        <h2>Common questions</h2>
-        <p>[Placeholder] Add short answers for frequent QuickCal questions (install, data location, troubleshooting).</p>
+        <h2>Where is my data?</h2>
+        <p>
+          On your device. QuickCal stores your library, logs, profile fields,
+          settings, theme, trial status, and photos locally. There is no
+          QuickCal account and no QuickCal cloud sync for that content.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>Trial</h2>
+        <p>
+          New installs receive a 14-day app-managed free trial. After it ends,
+          you can still browse Home, Library, History, and Settings. Writing
+          (logging, editing library items, saving profile changes, and similar
+          write actions) opens the unlock screen until you purchase or restore.
+          Existing data is not deleted when the trial ends.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>Purchase and restore</h2>
+        <p>
+          Unlock is a one-time lifetime purchase through the Apple App Store or
+          Google Play — not a subscription. Use Restore Purchase in Settings (or
+          on the paywall) if you already bought on the same platform with the
+          same store account.
+        </p>
+        <p>
+          Apple and Android purchases do not transfer automatically between
+          platforms. QuickCal does not validate receipts on its own server; it
+          relies on the store purchase/restore APIs and keeps a local unlock
+          cache after success.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>Clear History vs Erase All Data</h2>
+        <p>
+          <strong>Clear History</strong> removes all calorie log entries and
+          keeps your library, profile, settings, theme, tutorial state, and
+          entitlement.
+        </p>
+        <p>
+          <strong>Erase All Data</strong> permanently deletes your library,
+          history, and profile, restores settings defaults, and clears
+          development-only simulated purchase state. Trial timestamps and a real
+          store purchase cache are kept. The app asks for confirmation twice
+          before erasing.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>Uninstall</h2>
+        <p>
+          Uninstalling deletes local QuickCal data on that device. A lifetime
+          store purchase can usually be restored later on the same platform. The
+          local trial may start again after a fresh install because QuickCal has
+          no backend that tracks reinstalls.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>Photos</h2>
+        <p>
+          Optional photos for library items and your profile come from your
+          photo library. QuickCal does not use the camera for capture in the
+          current version. Photos stay in the app’s local storage on the device.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>Replay tutorial</h2>
+        <p>
+          Open Settings → Replay tutorial to see the guided tour again without
+          wiping your data.
+        </p>
       </section>
 
       <section class="content-block">
@@ -63,6 +144,7 @@
         <a class="btn btn--ghost" href="/quickcal/">QuickCal overview</a>
         <a class="btn btn--secondary" href="/quickcal/privacy/">Privacy Policy</a>
         <a class="btn btn--ghost" href="/quickcal/terms/">Terms of Use</a>
+        <a class="btn btn--ghost" href="/">All apps</a>
       </nav>
     </article>
   </main>
