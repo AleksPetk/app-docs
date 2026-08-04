@@ -35,7 +35,7 @@
 
       <h1>Privacy Policy</h1>
       <p class="lede">
-        QuickCal — effective and last updated: August 3, 2026
+        QuickCal — effective and last updated: August 4, 2026
       </p>
 
       <section class="content-block">
@@ -52,11 +52,13 @@
         <h2>2. Summary</h2>
         <p>
           QuickCal is designed to keep your food library, calorie logs,
-          settings, theme, tutorial status, trial information, purchase
-          entitlement cache, and optional library photos on your device. There
-          is no QuickCal account system and no QuickCal cloud sync for that
-          content. The app does not include analytics SDKs, advertising SDKs, or
-          third-party trackers in its current implementation.
+          settings, theme, tutorial status, Calorie Planner questionnaire
+          answers and estimate results, trial information, purchase entitlement
+          cache, and optional library photos on your device. There is no QuickCal
+          account system and no QuickCal cloud sync for that content. Planner
+          calculations run locally on the device. The app does not include
+          analytics SDKs, advertising SDKs, or third-party trackers in its
+          current implementation.
         </p>
       </section>
 
@@ -77,9 +79,9 @@
           to the library source when applicable.
         </p>
         <p>
-          <strong>App settings.</strong> Daily calorie goal, day reset time,
-          history retention preference, and a local purchase-status display
-          value.
+          <strong>App settings.</strong> Daily calorie goal, optional protein /
+          carbs / fat goals, day reset time, history retention preference, and a
+          local purchase-status display value.
         </p>
         <p>
           <strong>Theme.</strong> Your selected visual theme id.
@@ -87,6 +89,15 @@
         <p>
           <strong>Tutorial status.</strong> Whether the first-launch tutorial
           has been seen.
+        </p>
+        <p>
+          <strong>Calorie Planner.</strong> Questionnaire answers you provide
+          (such as sex, age, height, weight, unit preference, lifestyle
+          activity, training frequency, goal, and safety screening responses)
+          and the resulting local estimate snapshot (for example estimated
+          resting and maintenance calories, target calories, macros, BMI,
+          warnings, formula version, and calculated/applied timestamps). Logging
+          history is not used to compute planner estimates.
         </p>
         <p>
           <strong>Trial information.</strong> App-managed trial start and
@@ -108,9 +119,11 @@
         <h2>4. Permissions</h2>
         <p>
           QuickCal may request access to your photo library so you can attach
-          optional images to food library items. The app does not use the camera
-          for capture in the current implementation. Declining photo access
-          means you cannot add those photos; other features continue to work.
+          optional images to food library items, and may use the system file /
+          document picker when you export or import a backup. The app does not
+          use the camera for capture in the current implementation. Declining
+          photo access means you cannot add those photos; other features
+          continue to work.
         </p>
       </section>
 
@@ -118,9 +131,18 @@
         <h2>5. What leaves the device</h2>
         <p>
           Your food library, calorie logs, settings, theme, tutorial status,
-          trial information, purchase entitlement cache, and optional library
-          photos are not sent to a QuickCal backend. QuickCal does not operate a
-          cloud sync service for that data.
+          Calorie Planner answers and results, trial information, purchase
+          entitlement cache, and optional library photos are not sent to a
+          QuickCal backend. Planner calculations happen on the device. QuickCal
+          does not operate a cloud sync service for that data.
+        </p>
+        <p>
+          If you use Export Backup or Import Backup, the backup file is created
+          or read on your device and shared only through the channels you
+          choose (for example the system share sheet or a file you select).
+          Backups may include Calorie Planner settings and related local data.
+          Importing or exporting a backup does not change Apple (or Google)
+          purchase status. Apple purchases remain managed entirely by Apple.
         </p>
         <p>
           When you purchase or restore the lifetime unlock, or when the app
@@ -141,20 +163,22 @@
         <p>
           Local data is used only to provide QuickCal features on your device:
           building your library, logging intake, showing daily totals, applying
-          your settings and theme, running the first-launch tutorial, managing
-          the trial window, and remembering lifetime unlock status after a
-          successful store purchase or restore.
+          your settings and theme, running the first-launch tutorial, producing
+          optional Calorie Planner estimates from your questionnaire answers,
+          managing the trial window, and remembering lifetime unlock status
+          after a successful store purchase or restore.
         </p>
       </section>
 
       <section class="content-block">
         <h2>7. Sharing</h2>
         <p>
-          AleksPetk does not sell your QuickCal library, logs, settings, or
-          photos. Because that content stays on the device, it is not shared
-          with AleksPetk through a QuickCal account or sync service. Platform
-          stores (Apple or Google) process purchase-related information
-          according to their own policies when you buy or restore.
+          AleksPetk does not sell your QuickCal library, logs, settings, planner
+          answers, or photos. Because that content stays on the device (unless
+          you deliberately export a backup), it is not shared with AleksPetk
+          through a QuickCal account or sync service. Platform stores (Apple or
+          Google) process purchase-related information according to their own
+          policies when you buy or restore.
         </p>
       </section>
 
@@ -164,18 +188,21 @@
           <strong>History retention.</strong> In Settings you can keep log
           history for 1 week, 1 month, 1 year (default), or unlimited. When a
           limited window is active, older log entries are removed automatically.
-          Retention does not delete your library, settings, or photos.
+          Retention does not delete your library, settings, Calorie Planner
+          data, or photos.
         </p>
         <p>
           <strong>Clear History.</strong> Deletes all log entries while keeping
-          your library, settings, theme, tutorial state, and entitlement.
+          your library, settings, theme, tutorial state, Calorie Planner data,
+          and entitlement.
         </p>
         <p>
           <strong>Erase All Data.</strong> Permanently deletes your library
-          (including managed library photos) and all history, and restores
-          settings defaults (including tutorial state and theme). Trial
-          timestamps and a real store purchase cache are preserved. Simulated
-          development purchase state is cleared.
+          (including managed library photos), all history, and Calorie Planner
+          answers/results, and restores settings defaults (including tutorial
+          state, theme, and macro goals). Trial timestamps and a real store
+          purchase cache are preserved. Simulated development purchase state is
+          cleared.
         </p>
         <p>
           <strong>Uninstall.</strong> Removing the app deletes local QuickCal
@@ -191,7 +218,8 @@
         <h2>9. Children</h2>
         <p>
           QuickCal is not directed at children and is not intended for use by
-          children under 13 (or the minimum age required in your region). Do not
+          children under 13 (or the minimum age required in your region). The
+          Calorie Planner estimates are intended for adults 18 and older. Do not
           provide personal information through the app if you are not old enough
           to use it under applicable rules.
         </p>
@@ -202,8 +230,8 @@
         <p>
           Data is stored using the device’s local app storage (SQLite and local
           files). No security measure is perfect. You are responsible for
-          protecting access to your device. AleksPetk does not claim absolute
-          security of on-device data.
+          protecting access to your device and any backup files you export.
+          AleksPetk does not claim absolute security of on-device data.
         </p>
       </section>
 
