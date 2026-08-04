@@ -51,14 +51,15 @@
       <section class="content-block">
         <h2>2. Summary</h2>
         <p>
-          QuickCal is designed to keep your food library, calorie logs,
-          settings, theme, tutorial status, Calorie Planner questionnaire
-          answers and estimate results, trial information, purchase entitlement
-          cache, and optional library photos on your device. There is no QuickCal
-          account system and no QuickCal cloud sync for that content. Planner
-          calculations run locally on the device. The app does not include
-          analytics SDKs, advertising SDKs, or third-party trackers in its
-          current implementation.
+          QuickCal is designed to keep My Library items, calorie logs, settings,
+          theme, tutorial status, Calorie Planner questionnaire answers and
+          estimate results, trial information, purchase entitlement cache, and
+          optional library photos on your device. A bundled offline QuickCal
+          Reference dataset also ships inside the app. There is no QuickCal
+          account system and no QuickCal cloud sync for your content. Planner
+          calculations and reference searches run locally on the device. The app
+          does not include analytics SDKs, advertising SDKs, or third-party
+          trackers in its current implementation.
         </p>
       </section>
 
@@ -69,9 +70,18 @@
           locally:
         </p>
         <p>
-          <strong>Food library.</strong> Item name, calories, optional protein,
+          <strong>My Library.</strong> Item name, calories, optional protein,
           carbs, and fat, optional photo, pin status, and logging mode (Quick
-          Log or Portion).
+          Log or Portion). Items you copy from QuickCal Reference become normal
+          local library items under your control.
+        </p>
+        <p>
+          <strong>QuickCal Reference (bundled).</strong> A read-only offline
+          catalog of approximately 150 curated ingredients (primarily raw,
+          uncooked, or dry, natural / minimally processed foods) based on USDA
+          FoodData Central reference data. The catalog ships inside the app; it
+          is not downloaded from the internet and is not a community database.
+          Searches and lookups of this catalog stay on device.
         </p>
         <p>
           <strong>Daily log history.</strong> Date, time, calories, optional
@@ -130,19 +140,25 @@
       <section class="content-block">
         <h2>5. What leaves the device</h2>
         <p>
-          Your food library, calorie logs, settings, theme, tutorial status,
+          Your My Library items, calorie logs, settings, theme, tutorial status,
           Calorie Planner answers and results, trial information, purchase
           entitlement cache, and optional library photos are not sent to a
           QuickCal backend. Planner calculations happen on the device. QuickCal
-          does not operate a cloud sync service for that data.
+          Reference searches and nutrition lookups are performed offline from
+          the bundled dataset; no reference searches are sent to QuickCal
+          servers and no online nutrition lookups are performed for that
+          catalog. QuickCal does not operate a cloud sync service for your data.
         </p>
         <p>
           If you use Export Backup or Import Backup, the backup file is created
           or read on your device and shared only through the channels you
           choose (for example the system share sheet or a file you select).
-          Backups may include Calorie Planner settings and related local data.
-          Importing or exporting a backup does not change Apple (or Google)
-          purchase status. Apple purchases remain managed entirely by Apple.
+          Backups include your local data such as My Library items you created
+          or copied, logs, settings, and Calorie Planner settings. The bundled
+          QuickCal Reference catalog is not exported. Restoring a backup
+          restores copied My Library items normally. Importing or exporting a
+          backup does not change Apple (or Google) purchase status. Apple
+          purchases remain managed entirely by Apple.
         </p>
         <p>
           When you purchase or restore the lifetime unlock, or when the app
@@ -162,11 +178,12 @@
         <h2>6. How information is used</h2>
         <p>
           Local data is used only to provide QuickCal features on your device:
-          building your library, logging intake, showing daily totals, applying
-          your settings and theme, running the first-launch tutorial, producing
-          optional Calorie Planner estimates from your questionnaire answers,
-          managing the trial window, and remembering lifetime unlock status
-          after a successful store purchase or restore.
+          building My Library, browsing the offline QuickCal Reference, logging
+          intake, showing daily totals, applying your settings and theme,
+          running the first-launch tutorial, producing optional Calorie Planner
+          estimates from your questionnaire answers, managing the trial window,
+          and remembering lifetime unlock status after a successful store
+          purchase or restore.
         </p>
       </section>
 
@@ -188,21 +205,22 @@
           <strong>History retention.</strong> In Settings you can keep log
           history for 1 week, 1 month, 1 year (default), or unlimited. When a
           limited window is active, older log entries are removed automatically.
-          Retention does not delete your library, settings, Calorie Planner
-          data, or photos.
+          Retention does not delete My Library, settings, Calorie Planner data,
+          photos, or the bundled QuickCal Reference.
         </p>
         <p>
           <strong>Clear History.</strong> Deletes all log entries while keeping
-          your library, settings, theme, tutorial state, Calorie Planner data,
-          and entitlement.
+          My Library, settings, theme, tutorial state, Calorie Planner data, the
+          bundled QuickCal Reference, and entitlement.
         </p>
         <p>
-          <strong>Erase All Data.</strong> Permanently deletes your library
-          (including managed library photos), all history, and Calorie Planner
-          answers/results, and restores settings defaults (including tutorial
-          state, theme, and macro goals). Trial timestamps and a real store
-          purchase cache are preserved. Simulated development purchase state is
-          cleared.
+          <strong>Erase All Data.</strong> Permanently deletes My Library
+          (including managed library photos and items you copied from
+          Reference), all history, and Calorie Planner answers/results, and
+          restores settings defaults (including tutorial state, theme, and macro
+          goals). The bundled QuickCal Reference remains part of the app. Trial
+          timestamps and a real store purchase cache are preserved. Simulated
+          development purchase state is cleared.
         </p>
         <p>
           <strong>Uninstall.</strong> Removing the app deletes local QuickCal
@@ -236,7 +254,20 @@
       </section>
 
       <section class="content-block">
-        <h2>11. Changes</h2>
+        <h2>11. Third-party reference data</h2>
+        <p>
+          QuickCal Reference nutrition values are based on USDA FoodData Central
+          (SR Legacy) public-domain data. Attribution:
+        </p>
+        <p>
+          U.S. Department of Agriculture, Agricultural Research Service.
+          FoodData Central, 2018.
+          <a href="https://fdc.nal.usda.gov/">https://fdc.nal.usda.gov/</a>.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>12. Changes</h2>
         <p>
           This policy may be updated when QuickCal’s data practices change. The
           “last updated” date at the top will change when a revision is
@@ -246,7 +277,7 @@
       </section>
 
       <section class="content-block">
-        <h2>12. Contact</h2>
+        <h2>13. Contact</h2>
         <p>
           Privacy questions:
           <a href="mailto:support@alekspetk.com">support@alekspetk.com</a>.
