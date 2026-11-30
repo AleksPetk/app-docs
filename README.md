@@ -7,8 +7,15 @@ Static documentation site for standalone and local AleksPetk apps that do not ha
 ## What’s included
 
 - Homepage listing supported apps
-- Per-app Privacy Policy, Terms of Use, and Support pages
+- Per-app Overview, Privacy Policy, Terms of Use, and Support pages
 - Shared plain HTML/CSS (no framework, no build step)
+
+## Apps
+
+| App | Folder | Public routes |
+| --- | --- | --- |
+| QuickCal | `quickcal/` | `/quickcal/`, `/quickcal/privacy/`, `/quickcal/terms/`, `/quickcal/support/` |
+| Kurabon | `kurabon/` | `/kurabon/`, `/kurabon/privacy/`, `/kurabon/terms/`, `/kurabon/support/` |
 
 ## Local preview
 
@@ -22,15 +29,21 @@ Then open [http://localhost:8080](http://localhost:8080).
 
 ## Adding another app
 
+Keep the same design system (`styles.css`) and URL pattern:
+
 1. Create a folder (for example `myapp/`) with:
-   - `index.html` (optional overview)
+   - `index.html` (overview)
    - `privacy/index.html`
    - `terms/index.html`
    - `support/index.html`
+   - optional `assets/` for an optimized app icon (prefer ~64–192px PNG, not a raw 1024 store asset)
 2. Add an app card on the homepage (`index.html`) linking to those pages.
-3. Reuse `styles.css`.
+3. Reuse existing header, footer, breadcrumb, `.content-block`, and button classes.
+4. Base Privacy / Terms / Support wording on verified app behavior — do not invent accounts, analytics, cloud sync, purchases, or encryption claims.
+5. Preview locally and check desktop + mobile layout before committing.
+6. Push to `main` (GitHub Pages deploys from the repository root).
 
-Do not add full web platforms that already have their own site.
+Do not add full web platforms that already have their own site. Do not create a separate microsite or redesign for each app.
 
 ## GitHub Pages
 
