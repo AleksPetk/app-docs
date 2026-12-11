@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Overview of Kurabon, the offline-first receipt and expense manager by AleksPetk.">
+  <meta name="description" content="Overview of Kurabon, the privacy-focused receipt and expense organizer by AleksPetk.">
   <title>Kurabon — AleksPetk App Docs</title>
   <link rel="stylesheet" href="/styles.css">
 </head>
@@ -43,10 +43,9 @@
         <div>
           <h1>Kurabon</h1>
           <p class="lede">
-            An offline-first receipt and expense manager for personal use and
-            small businesses. Organize money in Spaces, capture receipts on
-            your device, review totals, and export when you choose. Developed
-            by AleksPetk.
+            A privacy-focused receipt scanner, expense tracker, and personal
+            bookkeeping app. Keep income, expenses, and receipt photos in
+            separate Spaces on your device. Developed by AleksPetk.
           </p>
         </div>
       </div>
@@ -54,105 +53,114 @@
       <section class="content-block">
         <h2>What it is</h2>
         <p>
-          Kurabon keeps a local ledger of income and expenses with optional
-          receipt photographs. There is no Kurabon account and no Kurabon cloud
-          sync for your financial data. Capture, review, categorize, filter,
-          export, and back up on the device you control.
+          Kurabon 1.0.0 is prepared for its first public iOS release. There is
+          no Kurabon account and no developer-operated backend for your
+          financial records. The initial iOS release is free and does not
+          include advertising, subscriptions, or in-app purchases. Pricing may
+          change in a future version.
+        </p>
+        <p>
+          Android is still in production qualification and is not publicly
+          available. Optional AI features described below are iOS-only in this
+          release.
         </p>
       </section>
 
       <section class="content-block">
         <h2>Spaces</h2>
         <p>
-          Create independent financial Spaces — for example personal and
-          business — each with its own currency. Records in one Space stay
-          separate from another, so you can track different wallets without
-          mixing them.
+          Create independent Spaces for personal spending, family, business,
+          travel, or any other set of records you want to keep apart. Each
+          Space has its own currency, categories, transactions, dashboard, and
+          reports. Amounts in different currencies are not silently combined.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Expenses, income, and receipts</h2>
+        <h2>Receipts, income, and expenses</h2>
         <p>
-          Add expenses and income manually with categories, purchase dates,
-          merchants or descriptions, and invoice paid/unpaid status where it
-          applies. Or take a receipt photo / import from your library, review
-          recognized fields, correct anything that looks wrong, then save.
-          Receipt images stay attached to the transaction in local storage.
+          Photograph a receipt or import existing photos, including multi-page
+          receipts. Standard Recognition reads the receipt on the device with
+          Apple’s on-device text recognition. It does not download an AI model,
+          does not require an account, and does not send the image to a cloud
+          recognition service. Review and correct the merchant, date, amount,
+          currency, and category before you save.
         </p>
         <p>
-          On-device text recognition is available on supported iOS builds.
-          Recognition is helpful, not perfect — always check amounts and
-          merchants before saving. Android OCR is not available in the current
-          release path.
-        </p>
-      </section>
-
-      <section class="content-block">
-        <h2>Overview and reporting</h2>
-        <p>
-          Inside a Space you can see income, expense, and net totals, category
-          breakdowns with a donut chart, trends, and a filterable transaction
-          history. Filter by period, category, merchant, type, invoice status,
-          and whether a receipt image is attached.
+          You can also enter income and expenses manually, create or rename
+          categories, and attach receipt images. Recognition can be wrong,
+          especially on handwriting, glare, or unusual layouts. Always check
+          important figures before relying on them.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Exports and backups</h2>
+        <h2>Optional local AI</h2>
         <p>
-          Financial exports (separate from full app backup) include filtered
-          Excel (XLSX), CSV, PDF summaries, receipt image packages, and
-          spreadsheet-plus-receipt archives. Files leave the device only when
-          you share them through the system share sheet.
+          On a compatible iPhone, Settings → Receipt recognition can download
+          an optional local model: Qwen3.5-2B in GGUF form, about 1.95 GB
+          including the vision projector. The files come from Hugging Face.
+          Internet is required only for that download. After installation,
+          supported AI receipt recognition and Ask Kurabon run on the device.
+          Receipt images, financial records, and questions are not sent to an
+          external AI service.
         </p>
         <p>
-          Backup &amp; restore creates a portable ZIP of your local ledger and
-          receipt images with integrity checks (SHA-256). That ZIP is for
-          moving or safeguarding your data — it is not a financial report, and
-          it is not passphrase-encrypted in the current implementation.
-        </p>
-      </section>
-
-      <section class="content-block">
-        <h2>Privacy and offline use</h2>
-        <p>
-          Kurabon does not require an account. Receipt recognition runs on the
-          device where supported; there is no cloud OCR processing by Kurabon.
-          The current implementation does not include analytics, advertising,
-          or tracking SDKs. Exports and backups you create may leave the device
-          through channels you choose, and your operating system may include
-          app data in device backups (for example iCloud Backup).
+          AI is optional. Kurabon remains usable with Standard Recognition if
+          you skip the download, the device does not have enough storage or
+          memory, or an AI request fails. The model is loaded for a request and
+          released afterward. AI can use extra battery and temporary memory.
+          Results can still contain errors.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Languages and platforms</h2>
+        <h2>Ask Kurabon</h2>
         <p>
-          The app UI is available in English, Japanese, and German. Kurabon is
-          built for iOS and Android. iOS is the primary release path (including
-          TestFlight preparation). Android packaging is present in the project;
-          on-device receipt recognition on Android is not verified for the
-          current release.
+          When optional AI is installed and enabled, Ask Kurabon can answer
+          supported questions about records already saved in a selected Space,
+          such as spending this month, grocery totals, larger expenses, or
+          merchants. Follow-up questions can use the active conversation, for
+          example narrowing a period. The app calculates totals from your saved
+          records. The assistant does not change or save transactions unless
+          you review and confirm a draft. Conversations stay in the current
+          session and are not a cloud chat history.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Important limitations</h2>
+        <h2>Reports, exports, and backups</h2>
         <p>
-          Kurabon is a personal and small-business helper. It does not guarantee
-          tax, accounting, or electronic-bookkeeping compliance in any
-          jurisdiction. PDF exports currently use a Latin font path, so some
-          Japanese or other CJK characters may not render correctly. Always keep
-          your own professional advice for taxes and bookkeeping.
+          Each Space shows income, expenses, net balance, category breakdowns,
+          and filterable history. You can export CSV, Excel, and PDF reports,
+          and export receipt images. PDF reports use a bundled Japanese font.
+          Rare characters missing from that font may appear as a code-point
+          marker.
+        </p>
+        <p>
+          Backup &amp; restore creates a portable copy of your financial records
+          and receipt images, with integrity checks. The backup does not
+          include the optional AI model. There is no automatic cloud sync. If
+          you uninstall the app or lose the device without a usable backup,
+          locally stored records can be lost. Copies you already exported stay
+          wherever you saved them.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>Languages</h2>
+        <p>
+          The iOS app interface is available in English, Japanese, and German.
+          These documentation pages are published in English.
         </p>
       </section>
 
       <section class="content-block">
         <h2>Documents</h2>
         <p>
-          Read the legal and support pages linked below before installing or
-          relying on the app for important records.
+          Read the legal and support pages before relying on Kurabon for
+          important records. Kurabon does not replace an accountant, tax
+          adviser, or other professional.
         </p>
       </section>
 

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Help, FAQ, and support for Kurabon by AleksPetk.">
+  <meta name="description" content="Help and support for Kurabon by AleksPetk.">
   <title>Support — Kurabon</title>
   <link rel="stylesheet" href="/styles.css">
 </head>
@@ -35,189 +35,162 @@
 
       <h1>Support</h1>
       <p class="lede">
-        Help and FAQ for Kurabon. Answers below reflect the current app
-        implementation.
+        Help for Kurabon 1.0.0 on iOS. Android is not publicly available yet.
       </p>
 
       <section class="content-block">
         <h2>Contact</h2>
         <p>
           Email
-          <a href="mailto:support@alekspetk.com">support@alekspetk.com</a>
-          for support and privacy questions. Include your device platform
-          (iOS or Android), app version if known, and a short description of
-          the issue. Do not send passwords, private keys, or unnecessary copies
-          of full financial archives unless support specifically asks for a
-          sanitized example.
+          <a href="mailto:support@alekspetk.com">support@alekspetk.com</a>.
+          Include iOS, the app version (1.0.0, Build 13 if you are on this
+          release), and a short description of the problem. Do not send a full
+          financial archive unless support asks for a small example with private
+          details removed.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Getting started</h2>
+        <h2>Create your first Space</h2>
         <p>
-          After install, create or open a Space. Each Space is a separate
-          ledger with its own currency. Use Spaces to keep personal and
-          business (or other) finances organized independently.
-        </p>
-        <p>
-          From a Space dashboard you can add expenses or income, capture or
-          import a receipt, review activity, open reports, export filtered
-          data, and manage backup from Settings / tools.
+          Open Kurabon and create a Space, such as Personal, Family, Business,
+          or Travel. Choose the currency for that Space. Each Space keeps its
+          own categories, transactions, dashboard, and reports. You can add more
+          Spaces later. At least one active Space must remain.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Help — Spaces and currency</h2>
+        <h2>Scan or import a receipt</h2>
         <p>
-          Create a Space with a name and currency that match how you want
-          amounts stored and displayed for that ledger. You can maintain more
-          than one Space. Records stay isolated between Spaces.
+          From a Space, photograph a receipt or choose an existing photo. You
+          can keep more than one page with the same transaction. On the review
+          screen, check the merchant, date, amount, currency, and category.
+          Correct anything that looks wrong, then save. Open the transaction
+          later to see the stored photos.
+        </p>
+        <p>
+          If recognition fails or looks wrong, type the details yourself and
+          keep the photo. Lighting, focus, handwriting, and crumpled paper all
+          affect the result. Standard Recognition works without downloading an
+          AI model.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Help — Expenses and income</h2>
+        <h2>Add income, expenses, and categories</h2>
         <p>
-          Use manual entry to add an expense or income with amount, category,
-          date, merchant or description, and invoice paid/unpaid status when
-          relevant. You can edit transactions later and soft-delete entries
-          you no longer need.
+          Use manual entry for income or an expense when you do not have a
+          photo. Create or rename categories for that kind of spending. Archive
+          a category to hide it from new entries while keeping it on older
+          transactions. A category that is already used by records cannot be
+          permanently deleted; leave it archived so those records keep their
+          category.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Help — Scanning receipts</h2>
+        <h2>Install the optional AI model</h2>
         <p>
-          Choose capture to photograph a receipt, or import a photo from your
-          library. On supported iOS builds, on-device text recognition may
-          suggest fields. Review the Review screen carefully — correct
-          merchant, total, date, and category before confirming save. Receipt
-          images stay attached so you can open them later from the transaction
-          detail.
+          AI is optional. Kurabon works without it. On a compatible iPhone, open
+          Settings → Receipt recognition and confirm the download. The app
+          fetches about 1.95 GB (Qwen3.5-2B, including the vision projector)
+          from Hugging Face. You need an internet connection and roughly 2.02 GB
+          free for a fresh download. Wi-Fi is the safer choice. Mobile data may
+          cost extra if you allow it.
         </p>
         <p>
-          If recognition fails or looks wrong, enter the details manually and
-          keep the photo attached. Recognition quality depends on lighting,
-          focus, language, and receipt layout. Android on-device OCR is not
-          available in the current release path.
+          If the download stops, check your connection and free space, then try
+          again from the same screen. If Hugging Face temporarily limits the
+          download, wait and retry. If the phone does not have enough storage or
+          memory, skip AI and keep using Standard Recognition. After a
+          successful install, recognition and Ask Kurabon work on the device,
+          including when you are offline. You can remove the model in Settings
+          without deleting your records. Delete all data also removes the model.
         </p>
-      </section>
-
-      <section class="content-block">
-        <h2>Help — Filters and reports</h2>
         <p>
-          Use Activity filters for period, category, merchant, expense/income
-          type, invoice status, and whether a receipt image is attached. Space
-          overview and Reports show income, expense, net totals, category
-          breakdown (including a donut visualization), and trends for the
-          active filters.
+          AI can use extra battery and temporary memory. The app loads the model
+          for a request and releases it afterward. Availability depends on the
+          device. There is no guaranteed list of every compatible iPhone.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Help — Export</h2>
+        <h2>Ask Kurabon</h2>
         <p>
-          Export creates financial or receipt files for the filters you choose.
-          Supported formats include Excel (XLSX), CSV, PDF summary, receipt
-          image packages, and spreadsheet-plus-receipt archives. Sharing uses
-          the system share sheet — Kurabon does not email files automatically.
+          Ask Kurabon appears when AI recognition is installed and selected.
+          Choose a Space, then ask a question about records already saved there.
+          Examples: “How much did I spend this month?”, “How much did I spend on
+          groceries?”, “What were my biggest expenses?”, “Which merchants did I
+          spend the most with?”, and a follow-up such as “What about from June
+          to September?”
         </p>
         <p>
-          PDF summaries currently use a Latin font path; some Japanese or other
-          CJK characters may not render correctly. Prefer Excel or CSV when you
-          need complete text for Japanese ledgers. Exports are not a tax
-          compliance certificate.
-        </p>
-      </section>
-
-      <section class="content-block">
-        <h2>Help — Backup and restore</h2>
-        <p>
-          Backup creates a portable ZIP of the local ledger and receipt images
-          with integrity checks. Restore verifies checksums and replaces local
-          data only after validation — a bad or incomplete backup should fail
-          closed without corrupting the live ledger. Backup is not the same as
-          a filtered financial export. The current backup ZIP is not
-          passphrase-encrypted; store it safely.
+          The app calculates the answer from your saved records and shows the
+          filters it used. Amounts in different currencies stay separate.
+          Follow-ups use the current conversation only. Leaving the screen or
+          switching Space clears that conversation. A suggested new transaction
+          stays a draft until you review and confirm it. Ask Kurabon does not
+          browse the web or give professional tax advice.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>Help — Offline and privacy</h2>
+        <h2>Reports and export</h2>
         <p>
-          Core capture, ledger, filter, export, and backup features are designed
-          to work without a Kurabon account or Kurabon backend. Opening this
-          documentation site or sending email still needs network access when
-          you choose those links. Your operating system may include app data in
-          device backups according to your settings.
+          The Space dashboard shows income, expenses, and net balance, plus
+          spending by category. Filter activity by period and other fields the
+          screen offers. Export the current view as CSV, Excel, or PDF, or
+          export receipt images. Save or share the file with the system share
+          sheet to a place you control, such as Files. PDF text uses a bundled
+          Japanese font. A rare character missing from that font may show as a
+          code-point marker.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>FAQ</h2>
+        <h2>Backup and restore</h2>
         <p>
-          <strong>Where is my data?</strong><br>
-          On your device. Spaces, transactions, receipt images, and settings
-          are stored locally. There is no Kurabon account and no Kurabon cloud
-          sync for your content.
+          Use Backup &amp; restore to create a ZIP of your financial records and
+          receipt images. Store that file somewhere you control. The ZIP checks
+          integrity on restore and does not contain the AI model. After you move
+          to another iPhone, install the model again if you want AI. Restore
+          replaces local Kurabon data only after the file checks out. A damaged
+          backup should be rejected and leave your current data in place.
         </p>
         <p>
-          <strong>Does OCR leave my device?</strong><br>
-          Kurabon does not send receipt images to a Kurabon cloud OCR service.
-          On supported iOS builds, recognition runs on device. Always review
-          suggested values before saving.
+          There is no automatic cloud sync. If you delete the app or lose the
+          phone without a usable backup, the records stored only inside Kurabon
+          can be gone.
         </p>
+      </section>
+
+      <section class="content-block">
+        <h2>Archive, delete, and reset</h2>
         <p>
-          <strong>What if a receipt cannot be recognized?</strong><br>
-          Enter the transaction manually and keep the photo attached. Poor
-          lighting, crumpled paper, unusual layouts, or unsupported platforms
-          can prevent useful recognition.
+          Archive a Space when you want it out of the active list. You must keep
+          at least one active Space. Delete individual transactions from their
+          detail screen when the app offers that action. Settings → Delete all
+          data erases the local ledger, receipts, drafts, settings, and the
+          installed AI model on that device. It does not delete photos still in
+          your library or files you already exported.
         </p>
+      </section>
+
+      <section class="content-block">
+        <h2>Languages</h2>
         <p>
-          <strong>How do I view a stored receipt photo?</strong><br>
-          Open the transaction detail for that record. Linked receipt images
-          are available there when they were attached at save time.
-        </p>
-        <p>
-          <strong>What languages are supported?</strong><br>
-          English, Japanese, and German in the app UI. Change language in
-          Settings.
-        </p>
-        <p>
-          <strong>Is Kurabon available on Android?</strong><br>
-          The project includes Android packaging. The primary release and OCR
-          verification path is iOS. Do not assume Android OCR works until a
-          store build explicitly ships that capability.
-        </p>
-        <p>
-          <strong>Are there subscriptions or in-app purchases?</strong><br>
-          Not in the current product.
-        </p>
-        <p>
-          <strong>Does Delete all data remove my exports?</strong><br>
-          No. It clears local app data on that device. Files you already
-          shared, saved outside the app, or that remain in operating-system
-          backups are not automatically erased.
-        </p>
-        <p>
-          <strong>Is Kurabon tax-compliant software?</strong><br>
-          No. It is a helper for organizing receipts and records. It does not
-          guarantee tax or electronic-bookkeeping compliance. Ask a qualified
-          professional for advice that applies to you.
+          The app can be used in English, Japanese, or German. Change the
+          language in Settings. These help pages are in English.
         </p>
       </section>
 
       <section class="content-block">
         <h2>Related documents</h2>
         <p>
-          Review the
-          <a href="/kurabon/privacy/">Privacy Policy</a>
-          and
-          <a href="/kurabon/terms/">Terms of Use</a>
-          for legal information, or return to the
-          <a href="/kurabon/">Kurabon overview</a>
-          and
-          <a href="/">homepage</a>.
+          <a href="/kurabon/privacy/">Privacy Policy</a>,
+          <a href="/kurabon/terms/">Terms of Use</a>,
+          <a href="/kurabon/">Overview</a>.
         </p>
       </section>
 

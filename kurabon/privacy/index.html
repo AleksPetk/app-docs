@@ -35,15 +35,15 @@
 
       <h1>Privacy Policy</h1>
       <p class="lede">
-        Kurabon — effective and last updated: November 30, 2026
+        Kurabon 1.0.0 for iOS — effective and last updated: December 11, 2026
       </p>
 
       <section class="content-block">
         <h2>1. Who provides Kurabon</h2>
         <p>
-          Kurabon is provided by AleksPetk. This Privacy Policy explains what
-          information the Kurabon mobile app stores, what may leave your
-          device, and how you can delete local data. For questions, contact
+          Kurabon is provided by AleksPetk. This policy explains what the iOS
+          app stores on your device, when the app connects to the network, and
+          how you can delete local data. Questions:
           <a href="mailto:support@alekspetk.com">support@alekspetk.com</a>.
         </p>
       </section>
@@ -51,173 +51,186 @@
       <section class="content-block">
         <h2>2. Summary</h2>
         <p>
-          Kurabon is designed to keep Spaces, income and expense records,
-          categories, receipt photographs, OCR text derived on device (where
-          available), settings, and language preference on your device. There
-          is no Kurabon account system and no Kurabon cloud sync for your
-          content. On-device text recognition, where supported, runs locally —
-          Kurabon does not send receipt images to a Kurabon cloud OCR service.
-          The current implementation does not include analytics SDKs,
-          advertising SDKs, or third-party trackers.
+          Kurabon does not require an account. It does not operate a server
+          that stores your Spaces, transactions, receipt images, or Ask Kurabon
+          conversations. Standard Recognition and optional AI inference run on
+          the device. The current iOS app does not include advertising or
+          analytics tracking SDKs.
+        </p>
+        <p>
+          Kurabon is not an app that never uses the internet. If you choose to
+          install the optional AI model, the app downloads it from Hugging Face.
+          Opening Privacy, Terms, or Support links uses your browser. Exports,
+          backups, and any diagnostic file you choose to share leave the device
+          only through a destination you select.
         </p>
       </section>
 
       <section class="content-block">
         <h2>3. Information stored on your device</h2>
         <p>
-          Depending on how you use the app, Kurabon may store the following
-          locally:
+          Depending on how you use the app, Kurabon may store locally:
         </p>
         <p>
-          <strong>Spaces.</strong> Space name, currency, and related local
-          organization settings so personal and business (or other) ledgers
-          can stay separate.
+          <strong>Spaces and categories.</strong> Names, currencies, and
+          category lists, including categories you create, rename, or archive.
         </p>
         <p>
-          <strong>Transactions.</strong> Expenses and income you enter or
-          confirm, including amounts, currencies, categories, purchase dates,
-          merchants or descriptions, invoice/payment status where used, and
-          links to attached receipt images.
+          <strong>Transactions.</strong> Income and expenses you enter or
+          confirm, including amounts, dates, merchants or descriptions,
+          categories, invoice or payment status where used, and links to
+          receipt images.
         </p>
         <p>
-          <strong>Receipt photographs.</strong> Images you capture with the
-          camera or import from your photo library. Images are optimized and
-          saved in the app’s local document storage on the device. They are
-          not uploaded to a Kurabon server.
+          <strong>Receipt photographs.</strong> Images captured with the camera
+          or imported from your photo library, saved in the app’s local storage.
+          They are not uploaded to a Kurabon server or to a cloud recognition
+          service.
         </p>
         <p>
-          <strong>On-device recognition text.</strong> Where text recognition
-          is available, recognized text and structured field suggestions may
-          be stored with the receipt or transaction so you can review and edit
-          them. Recognition runs on the device; Kurabon does not operate a
-          cloud OCR backend for this purpose.
+          <strong>Recognition text.</strong> Text and field suggestions produced
+          on the device so you can review them before saving.
         </p>
         <p>
-          <strong>App settings.</strong> Preferences such as language
-          (English, Japanese, or German) and other local UI settings.
+          <strong>Optional AI model.</strong> If you install it, about 1.95 GB
+          of Qwen3.5-2B GGUF files, including the vision projector. This model
+          storage is excluded from the app’s iOS backup of those model files.
+          The model is not included in a Kurabon backup ZIP.
+        </p>
+        <p>
+          <strong>Ask Kurabon.</strong> The current conversation stays in the
+          session on the device. It is not stored as a permanent cloud chat
+          history. Leaving the screen or changing Space clears that context.
+        </p>
+        <p>
+          <strong>Settings.</strong> Preferences such as language (English,
+          Japanese, or German) and recognition mode.
         </p>
       </section>
 
       <section class="content-block">
         <h2>4. Permissions</h2>
         <p>
-          Kurabon may request camera access so you can photograph receipts, and
-          photo library access so you can import receipt images. Declining
-          these permissions means you cannot capture or import images that way;
-          manual entry and other features continue to work. The app may use
-          the system file / document picker when you restore a backup or share
-          an export.
+          Kurabon may request camera access to photograph receipts and photo
+          library access to import receipt images. If you decline, you can still
+          enter transactions manually. The document picker or share sheet is
+          used when you restore a backup or save an export.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>5. What leaves the device</h2>
+        <h2>5. On-device recognition and AI</h2>
         <p>
-          Your Spaces, transactions, receipt images, recognition text, and
-          settings are not sent to a Kurabon backend. Kurabon does not operate
-          a cloud sync service for your ledger. On-device OCR, where available,
-          does not send receipt images to a Kurabon cloud recognition service.
+          Standard Recognition uses Apple’s on-device text recognition. It does
+          not download a model and does not send receipt images to Kurabon or
+          to a cloud OCR service.
         </p>
         <p>
-          If you use Export (CSV, Excel/XLSX, PDF summary, receipt image
-          packages, or spreadsheet-plus-receipt archives) or Backup &amp;
-          Restore, files are created on your device and shared only through
-          channels you choose (for example the system share sheet or a file
-          you select). Anyone you share those files with can see the financial
-          and receipt information they contain.
-        </p>
-        <p>
-          Your operating system may include Kurabon’s local documents (such as
-          the database and receipt images) in device backups — for example
-          iCloud Backup on iOS or Android Auto Backup — according to your
-          device and account settings. That is your platform backup, not a
-          Kurabon cloud product, but it can copy app data off the device.
-        </p>
-        <p>
-          If you open Privacy Policy, Terms of Use, or contact links from the
-          app, your device may load this documentation site or start an email
-          to the support address you choose to use.
+          Optional AI recognition and Ask Kurabon run locally after you install
+          the model. Receipt images, ledger rows, and questions are not sent to
+          an external AI inference service. The model proposes an interpretation;
+          the app calculates financial totals from your saved records. The model
+          is loaded for a request and released afterward.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>6. How information is used</h2>
+        <h2>6. Optional model download</h2>
         <p>
-          Local data is used only to provide Kurabon features on your device:
-          organizing Spaces, recording income and expenses, attaching and
-          reviewing receipts, filtering and reporting, preparing exports you
-          request, and creating or restoring backups you initiate.
+          Installing AI is optional and starts only after you confirm it. The
+          app downloads two pinned files from Hugging Face
+          (<a href="https://huggingface.co/">huggingface.co</a>). An internet
+          connection is required for that download. Mobile-data charges may
+          apply if you allow cellular download.
+        </p>
+        <p>
+          Kurabon does not attach your financial records, receipt images, chat
+          messages, or diagnostics to these download requests. Hugging Face and
+          its content-delivery providers receive ordinary connection information
+          needed to deliver the files, such as your IP address and HTTP request
+          metadata. Kurabon does not control what those providers log or how
+          long they keep it. Their practices are described in
+          <a href="https://huggingface.co/privacy">Hugging Face’s privacy policy</a>.
+          This policy does not claim that Hugging Face collects nothing.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>7. Sharing</h2>
+        <h2>7. Other network use</h2>
         <p>
-          AleksPetk does not sell your Kurabon Spaces, transactions, or receipt
-          images. Because that content stays on the device unless you
-          deliberately export, back up, or share it, it is not shared with
-          AleksPetk through a Kurabon account or sync service.
+          Links to this documentation site or to email support open outside the
+          ledger. Your browser or mail app then follows its own connection. User
+          exports, backups, and an explicitly requested diagnostic share go only
+          to a destination you choose. Default diagnostics are technical and are
+          not a copy of your receipts.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>8. Accounts, analytics, and advertising</h2>
+        <h2>8. Operating-system backups</h2>
         <p>
-          Kurabon does not require a Kurabon account. The current
-          implementation does not include analytics SDKs, advertising SDKs, or
-          third-party behavioral trackers. There are no in-app purchases or
-          subscriptions in the current product.
+          iCloud Backup or a computer backup may include app documents according
+          to your device settings. Optional AI model files are stored so they
+          are excluded from that backup. Do not assume the operating system
+          never copies financial records. A Kurabon backup you create yourself
+          is the portable copy of the ledger and receipt images. It uses
+          integrity checks and does not include the AI model.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>9. Retention and deletion on device</h2>
+        <h2>9. Deletion</h2>
         <p>
-          You can edit or soft-delete individual transactions according to the
-          in-app controls. Settings includes a Delete all data action that
-          permanently removes local ledger data and related settings on that
-          device (with confirmation).
+          You can edit, archive, or delete individual records using the in-app
+          controls. Categories that are already used by records are kept in
+          archived form rather than removed from those records. Settings →
+          Delete all data resets the app and removes its local ledger, receipt
+          files, drafts, preferences, installed AI model, and related caches on
+          that device.
         </p>
         <p>
-          <strong>Uninstall.</strong> Removing the app deletes local Kurabon
-          data on that device, including the local database and stored receipt
-          images in the app sandbox. Uninstalling does not delete copies you
-          already exported, shared, or saved outside the app, and it does not
-          remove copies that may exist in operating-system backups until those
-          backups are managed or expire under your platform settings.
+          Uninstalling Kurabon deletes the app sandbox on that device, including
+          local records and the installed model. It does not delete photos that
+          remain in your photo library, files you already exported or backed up
+          elsewhere, or copies that may remain in an operating-system backup
+          until you manage that backup.
         </p>
-      </section>
-
-      <section class="content-block">
-        <h2>10. Backup integrity</h2>
         <p>
-          In-app backups use checksums (SHA-256) so restore can fail closed if
-          a file is corrupted or incomplete. The current backup ZIP is not
-          passphrase-encrypted. Protect exported and backup files the same way
-          you protect other sensitive documents.
+          If you uninstall the app or lose or damage the device without a usable
+          backup, locally stored records can be lost. Kurabon does not provide
+          automatic cloud recovery.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>11. Children</h2>
+        <h2>10. Children</h2>
         <p>
-          Kurabon is not directed at children and is not intended for use by
-          children under 13 (or the minimum age required in your region). Do
-          not provide personal information through the app if you are not old
-          enough to use it under applicable rules.
+          Kurabon is not directed at children under 13, or under the minimum age
+          required where you live.
         </p>
       </section>
 
       <section class="content-block">
-        <h2>12. Security</h2>
+        <h2>11. Security</h2>
         <p>
-          Data is stored using the device’s local app storage (SQLite and local
-          files). Kurabon relies on the operating system’s normal app sandbox
-          and device protections. AleksPetk does not claim absolute security of
-          on-device data and does not claim a separate application-level
-          encryption-at-rest layer beyond what the platform provides. You are
-          responsible for protecting access to your device and any export or
-          backup files you create.
+          Records are stored in the app’s local database and files, protected by
+          the device sandbox and your device passcode or biometrics. Kurabon
+          does not claim a separate encryption product beyond platform
+          protections. In-app backups use checksums so a damaged file can be
+          rejected. They are not passphrase-encrypted. You are responsible for
+          the device and for any export or backup you save elsewhere.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>12. App Store privacy label</h2>
+        <p>
+          The intended App Store privacy answer for this version is that the
+          developer does not collect your financial data. Because an optional
+          download contacts Hugging Face, the account holder should confirm that
+          label against Apple’s definitions and against Hugging Face’s own
+          privacy policy before submission. This page describes the product
+          behavior either way.
         </p>
       </section>
 
@@ -225,9 +238,7 @@
         <h2>13. Changes</h2>
         <p>
           This policy may be updated when Kurabon’s data practices change. The
-          “last updated” date at the top will change when a revision is
-          published on this site. Continued use after an update means you
-          should review the revised policy.
+          date above changes when a revision is published here.
         </p>
       </section>
 
@@ -236,7 +247,7 @@
         <p>
           Privacy questions:
           <a href="mailto:support@alekspetk.com">support@alekspetk.com</a>.
-          See also the <a href="/kurabon/support/">Support</a> page.
+          See also <a href="/kurabon/support/">Support</a>.
         </p>
       </section>
 
